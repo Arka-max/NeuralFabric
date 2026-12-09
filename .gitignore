@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NeuralFabric dependencies and build files
+.venv/
+__pycache__/
+*.pyc
+.env
+build/
+*.exe
+*.obj
